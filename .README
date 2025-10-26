@@ -1,0 +1,24 @@
+# Student Record Management System (CLI-Based)
+
+This is a simple Java-based command-line application to manage student records. It allows users to perform CRUD operations—Create, Read, Update, and Delete—on student data.
+
+## 🧠 Features
+
+- Add new student records
+- View all student records
+- Update existing student details
+- Delete student records
+- Menu-driven CLI interface
+
+## 🛠️ Technologies Used
+
+- Java
+- ArrayList (Java Collections)
+- VS Code / IntelliJ CE
+- Scanner class for input
+
+## 📦 How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/student-record-manager.git
